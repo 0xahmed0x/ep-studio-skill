@@ -31,7 +31,10 @@ key is set, ask the user to approve device authorization (see the API skill)
 or buy a prepaid key over x402 — never spend without the user's permission.
 Model IDs change; read the current list at
 `https://gen.pollinations.ai/models` and pick by capability, not by memory.
-Do not hardcode a model ID into the brief.
+Model IDs always include the provider prefix — for example
+`deepseek/deepseek-v4.1-flash` for text and
+`black-forest-labs/flux.1-schnell` for images. The bare short names are not
+valid IDs and the API rejects them. Do not hardcode a model ID into the brief.
 
 ## Pipeline
 
